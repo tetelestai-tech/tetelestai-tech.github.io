@@ -19,7 +19,7 @@ export const UI = {
       ["sites", "Sites"], ["landingPages", "Landing pages"], ["portfolio", "Projetos"],
     ],
     // Anchors of the homepage header and menu.
-    homeNav: [["#desafio", "Para quem"], ["#como", "Como funciona"], ["#preco", "Preço"], ["#duvidas", "Dúvidas"]],
+    homeNav: [["#desafio", "Para quem"], ["#como", "Como funciona"], ["#preco", "Preço"], ["#duvidas", "Dúvidas"], ["/criacao-de-landing-pages/", "Sites"]],
     cta: "Pedir orçamento",
     ctaWhatsApp: "Pedir orçamento no WhatsApp",
     waDefault: "Olá! Vim pelo site da Tetelestai e quero um orçamento.",
@@ -87,7 +87,7 @@ export const UI = {
     nav: [
       ["sites", "Websites"], ["landingPages", "Landing pages"], ["portfolio", "Projects"],
     ],
-    homeNav: [["#desafio", "Who it's for"], ["#como", "How it works"], ["#preco", "Pricing"], ["#duvidas", "FAQ"]],
+    homeNav: [["#desafio", "Who it's for"], ["#como", "How it works"], ["#preco", "Pricing"], ["#duvidas", "FAQ"], ["/en/landing-pages/", "Websites"]],
     cta: "Get a quote",
     ctaWhatsApp: "Get a quote on WhatsApp",
     waDefault: "Hi! I found Tetelestai's website and I'd like a quote.",

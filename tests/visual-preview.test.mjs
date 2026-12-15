@@ -144,7 +144,7 @@ test('header, menu and footer: anchors and diagnosis button on the home, quote r
   await withApp(({ render }) => {
     const pt = render('/');
     const header = pt.match(/<header[\s\S]*?<\/header>/)[0];
-    for (const [href, label] of [['#desafio', 'Para quem'], ['#como', 'Como funciona'], ['#preco', 'Preço'], ['#duvidas', 'Dúvidas']]) assert.ok(header.includes(`href="${href}"`) && header.includes(label), `header ${label}`);
+    for (const [href, label] of [['#desafio', 'Para quem'], ['#como', 'Como funciona'], ['#preco', 'Preço'], ['#duvidas', 'Dúvidas'], ['/criacao-de-landing-pages/', 'Sites']]) assert.ok(header.includes(`href="${href}"`) && header.includes(label), `header ${label}`);
     assert.ok(header.includes('Pedir diagnóstico') && header.includes('Diagnóstico'), 'full and short label of the header button');
     assert.match(header, /aria-label="Idioma"/);
     assert.ok(pt.match(/<div class="mobile-menu"[\s\S]*?<\/div>/)[0].includes('Pedir diagnóstico grátis no WhatsApp'));

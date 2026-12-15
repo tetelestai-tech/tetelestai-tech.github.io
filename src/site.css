@@ -115,6 +115,8 @@ html:not(.js) .site-head{background:rgba(0,12,25,.9);border-bottom-color:var(--l
 .brand img{transition:transform .4s var(--ease-back)}
 .brand__name{font-family:var(--label);font-size:16px;letter-spacing:.1em;transition:color .2s}
 .nav{display:flex;align-items:center;gap:4px 24px}
+.nav__link{white-space:nowrap}
+@media (max-width:1160px){.nav{gap:4px 16px}}
 .nav__link{position:relative;padding:12px 0;color:var(--muted);text-decoration:none;font-size:15px;font-weight:500;transition:color .2s}
 .nav__link::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;border-radius:2px;background:var(--text);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
 .nav__link[aria-current="page"]{color:var(--text)}

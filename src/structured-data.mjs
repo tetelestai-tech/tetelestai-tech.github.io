@@ -112,12 +112,25 @@ export function pageStructuredData({ page, locale, title, description }) {
       // Audience pages (20/11) serve the Federal District, like the homepage; the other services, Brazil.
       areaServed: service.serviceArea ? { "@type": "AdministrativeArea", name: service.serviceArea } : AREA_SERVED,
     };
-    if (page === "landingPages") node.offers = { "@type": "Offer", price: "394.00", priceCurrency: "BRL",
-    description: service.intro,
-    priceSpecification: { "@type": "CompoundPriceSpecification", priceCurrency: "BRL", price: "394.00", priceComponent: [
-      { "@type": "UnitPriceSpecification", name: service.label, price: service.price, priceCurrency: "BRL" },
-      { "@type": "UnitPriceSpecification", name: locale === "en" ? "First month" : "Primeira mensalidade", price: "97.00", priceCurrency: "BRL" },
-    ] }, url, availability: "https://schema.org/InStock" };
+    if (page === "landingPages") {
+      const en = locale === "en";
+      const offer = (name, total, firstMonth, description) => ({
+        "@type": "Offer", name, url, description, price: total, priceCurrency: "BRL",
+        priceSpecification: {
+          "@type": "CompoundPriceSpecification", priceCurrency: "BRL", price: total,
+          priceComponent: [
+            { "@type": "UnitPriceSpecification", name: service.label, price: service.price, priceCurrency: "BRL" },
+            { "@type": "UnitPriceSpecification", name: en ? "First month" : "Primeira mensalidade", price: firstMonth, priceCurrency: "BRL" },
+          ],
+        },
+      });
+      node.offers = [
+        { ...offer(service.eyebrow, service.price, "0.00", service.intro),
+          eligibleRegion: { "@type": "AdministrativeArea", name: "Distrito Federal, Brasil" } },
+        offer(en ? "Regular price" : "Preço regular", "394.00", "97.00",
+          en ? "R$ 394 at signing, then R$ 97 per month." : "R$ 394 na contratação e depois R$ 97 por mês."),
+      ];
+    }
     graph.push(node);
     webpage.mainEntity = { "@id": serviceId };
   }

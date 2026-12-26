@@ -153,10 +153,10 @@ test('header, menu and footer: anchors and diagnosis button on the home, quote r
     assert.ok(render('/en/').match(/<header[\s\S]*?<\/header>/)[0].includes('Request a diagnosis'));
     // Other pages keep the quote rule; the landing page keeps its own button.
     assert.ok(render('/criacao-de-sites/').match(/<header[\s\S]*?<\/header>/)[0].includes('Pedir orçamento'));
-    for (const [route, label] of [['/criacao-de-landing-pages/', 'R$ 394 na assinatura'], ['/en/landing-pages/', 'R$ 394 at signing']]) {
+    for (const [route, label] of [['/criacao-de-landing-pages/', 'Pedir proposta'], ['/en/landing-pages/', 'Get a quote']]) {
       const landingHeader = render(route).match(/<header[\s\S]*?<\/header>/)[0];
       assert.ok(landingHeader.includes(label));
-      assert.doesNotMatch(landingHeader, /297\s*\+/);
+      assert.doesNotMatch(landingHeader, /R\$\s*(?:394|297)|R%24(?:%20|\+)(?:394|297)/);
     }
     assert.ok(!render('/criacao-de-sites/').match(/<header[\s\S]*?<\/header>/)[0].includes('Diagnóstico'));
     for (const [path, descriptor, tagline] of [['/', 'IA e automação · advocacia e cartórios', 'Tecnologia com propósito.'], ['/en/', 'AI and automation · law firms and notary offices', 'Technology with purpose.'], ['/criacao-de-sites/', 'IA e automação · advocacia e cartórios', 'Tecnologia com propósito.'], ['/privacidade/', 'IA e automação · advocacia e cartórios', 'Tecnologia com propósito.']]) {
@@ -241,8 +241,14 @@ test('the landing page keeps its price, exit rule and cancellation row, in both 
       const receipt = html.match(/<div class="receipt">[\s\S]*?<p class="receipt__note">/)?.[0] ?? '';
       assert.ok(receipt.includes(`<span>${want.row}</span>`), `${path}: cancellation row on the price note`);
       assert.ok(receipt.includes('R$ 297') || receipt.includes('R$ 297'), `${path}: R$ 297 on the landing page`);
-    assert.match(receipt, /R\$[\s\u00a0]394/, `${path}: full amount at signing`);
-    assert.match(receipt, /R\$[\s\u00a0]97/, `${path}: first monthly fee`);
+      assert.match(receipt, /R\$\s394/, 'regular amount at signing');
+      assert.match(receipt, /5 primeiros contratos|First 5 contracts/);
+      assert.match(receipt, /31º dia|day 31/);
+      assert.match(receipt, /Oficinas e marcenarias do DF|Auto repair and woodworking shops in the Federal District/);
+      assert.match(receipt, /<strong>R\$\s297<\/strong>/);
+      assert.match(receipt, /<del>R\$\s97<\/del>/);
+      assert.equal((receipt.match(/<del>/g) ?? []).length, 1);
+      assert.match(receipt, /R\$[\s\u00a0]97/, `${path}: first monthly fee`);
       const faq = html.match(/<section class="faq-section[\s\S]*?<\/section>/)?.[0] ?? '';
       assert.ok(faq.includes(`<summary>${want.question}</summary>`), `${path}: cancellation question`);
       assert.match(faq, want.notice, `${path}: notice period in the answer`);

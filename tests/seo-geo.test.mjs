@@ -62,9 +62,16 @@ test("the commercial HTML pages identify the same organization and their own act
   assert.ok(!homeGraph.some(node => node["@type"] === "Offer") && !JSON.stringify(homeGraph).includes('"price"'), "the R$ 297 Offer stays on the landing page only");
   assert.ok(JSON.stringify(graphOf(await readPage("/criacao-de-landing-pages/"))).includes('"price":"297.00"'));
   for (const path of ['/criacao-de-landing-pages/', '/en/landing-pages/']) {
-    const offer = graphOf(await readPage(path)).find(item => item['@type'] === 'Service').offers;
-    assert.equal(offer.price, '394.00');
-    assert.deepEqual(offer.priceSpecification.priceComponent.map(s => s.price), ['297.00', '97.00']);
+    const offers = graphOf(await readPage(path)).find(item => item['@type'] === 'Service').offers;
+    assert.equal(offers.length, 2);
+    const [campaign, regular] = offers;
+    assert.equal(campaign.price, '297.00');
+    assert.deepEqual(campaign.priceSpecification.priceComponent.map(s => s.price), ['297.00', '0.00']);
+    assert.match(campaign.name, /5 primeiros contratos|First 5 contracts/);
+    assert.match(campaign.description, /31º dia|day 31/);
+    assert.equal(campaign.eligibleRegion.name, 'Distrito Federal, Brasil');
+    assert.equal(regular.price, '394.00');
+    assert.deepEqual(regular.priceSpecification.priceComponent.map(s => s.price), ['297.00', '97.00']);
   }
 });
 

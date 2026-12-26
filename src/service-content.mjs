@@ -21,7 +21,7 @@ export const SERVICE_PAGES = {
       eyebrow: "Site ou landing page?", title: "Escolha pelo que o seu cliente precisa ver",
       options: [
         { badge: "Várias páginas", title: "Site completo", items: ["Uma página para cada serviço", "Galeria, sobre, perguntas e contato", "Mais chances de aparecer no Google para cada serviço", "Pode crescer com blog ou versão em inglês"], price: "Sob orçamento", cta: "Pedir orçamento do site" },
-        { badge: "Uma página", title: "Landing page", items: ["Uma oferta e uma ação", "Primeira versão em até 2 dias úteis após pagamento e material completo", "Ideal para mandar no WhatsApp e na bio", "Pode virar um site completo depois"], price: "R$ 394 na assinatura. Depois, R$ 97/mês.", cta: "Ver a landing page" },
+        { badge: "Uma página", title: "Landing page", items: ["Uma oferta e uma ação", "Primeira versão em até 2 dias úteis após pagamento e material completo", "Ideal para mandar no WhatsApp e na bio", "Pode virar um site completo depois"], price: "R$ 297 na contratação", priceNote: "5 primeiros contratos de oficinas e marcenarias do DF. Manutenção grátis por 30 dias a partir da publicação. R$ 97 por mês a partir do 31º dia. Preço regular de R$ 394 na contratação e depois R$ 97 por mês.", cta: "Ver a landing page" },
       ],
     },
     features: {
@@ -42,7 +42,7 @@ export const SERVICE_PAGES = {
     how: { eyebrow: "Como funciona", title: "Do primeiro contato ao site no ar" },
     faqTitle: { eyebrow: "Dúvidas", title: "Perguntas sobre criação de sites" },
     faqs: [
-      { q: "Quanto custa um site completo?", a: "Depende do número de páginas e dos recursos. O preço sai por escrito depois de uma conversa pelo WhatsApp, junto com o prazo e o que está incluso. A oferta de R$ 394 na assinatura e R$ 97 por mês a partir do segundo mês vale só para a landing page." },
+      { q: "Quanto custa um site completo?", a: "Depende do número de páginas e dos recursos. O preço sai por escrito depois de uma conversa pelo WhatsApp, junto com o prazo e o que está incluso. A promoção para oficinas e marcenarias do DF vale só para a landing page. Na landing page sem promoção, R$ 297 (site) + R$ 97 (primeira mensalidade) = R$ 394 na assinatura. Depois, R$ 97 por mês." },
       { q: "Quanto tempo leva para o site ficar pronto?", a: "O prazo do site institucional vem na proposta. Para a landing page, você recebe a primeira versão em até 2 dias úteis após a confirmação do pagamento e o recebimento de todo o material. Só publicamos com a sua aprovação." },
       { q: "O site aparece no Google e nos assistentes de IA?", a: "O site sai otimizado para SEO e GEO: títulos, descrições, dados estruturados, mapa do site e textos claros, que o Google e assistentes como ChatGPT, Gemini e Perplexity conseguem entender e citar. A posição nos resultados depende também da concorrência e do conteúdo ao longo do tempo." },
       { q: "Preciso ter textos e fotos prontos?", a: "Ajuda juntar o que você já tem. A proposta deixa combinado o que será usado, o que falta preparar e quem cuida de cada parte." },
@@ -54,16 +54,16 @@ export const SERVICE_PAGES = {
   landingPages: {
     path: "/criacao-de-landing-pages/",
     label: "Criação de landing pages",
-    metaTitle: "Criação de landing page: R$ 394 na assinatura | Tetelestai",
-    metaDescription: "Landing page sob medida com botão de WhatsApp. R$ 394 na assinatura, incluindo a primeira mensalidade. Depois, R$ 97 por mês.",
-    eyebrow: "Landing page · Uma página",
-    heading: "Landing page sob medida por R$ 394 na assinatura",
-    intro: "R$ 297 pela página e R$ 97 pela primeira mensalidade. Depois, R$ 97 por mês. Receba a primeira versão em até 2 dias úteis após a confirmação do pagamento e o recebimento de todo o material. Só publicamos com a sua aprovação.",
+    metaTitle: "Criação de landing page | Oferta para oficinas e marcenarias do DF",
+    metaDescription: "5 primeiros contratos de oficinas e marcenarias do DF. Site por R$ 297 na contratação, 30 dias grátis a partir da publicação e R$ 97 por mês a partir do 31º dia.",
+    eyebrow: "Oficinas e marcenarias do DF · 5 primeiros contratos",
+    heading: "Landing page por R$ 297 na contratação",
+    intro: "Você tem 30 dias de manutenção grátis a partir da publicação do site. A primeira mensalidade de R$ 97 vence no 31º dia. Depois, R$ 97 por mês. Fora da promoção, são R$ 394 na contratação e depois R$ 97 por mês.",
     ctaLabel: "Quero minha landing page",
     secondaryLabel: "Ver um exemplo no ar",
-    waMessage: "Olá! Quero a landing page de R$ 394 na assinatura e R$ 97 por mês a partir do segundo mês.",
+    waMessage: "Olá! Quero uma proposta de landing page. A promoção para oficinas e marcenarias do DF ainda está disponível?",
     price: "297.00",
-    facts: [["Preço", "R$ 394 na assinatura. Depois, R$ 97/mês."], ["Inclui", "1 página com até 5 seções"], ["Oferta e textos", "Sob medida para o seu negócio"], ["SEO e GEO", "Incluso"], ["Celular e WhatsApp", "Incluso"], ["Prazo", "Primeira versão em até 2 dias úteis após pagamento e material completo"], ["Mensalidade", "Hospedagem, SSL, backup e 1 atualização/mês"], ["Domínio .com.br", "12 meses inclusos, no seu nome"]],
+    facts: [["Promoção no DF", "5 contratos no total entre oficinas e marcenarias"], ["Inclui", "1 página com até 5 seções"], ["Oferta e textos", "Sob medida para o seu negócio"], ["SEO e GEO", "Incluso"], ["Celular e WhatsApp", "Incluso"], ["Prazo", "Primeira versão em até 2 dias úteis após pagamento e material completo"], ["Mensalidade", "Hospedagem, SSL, backup e 1 atualização/mês"], ["Domínio .com.br", "12 meses inclusos, no seu nome"]],
     audience: {
       eyebrow: "Para quem é", title: "Para negócios que vendem pela conversa",
       items: [
@@ -93,12 +93,12 @@ export const SERVICE_PAGES = {
     faqs: [
       { q: "A landing page substitui o site da empresa?", a: "Não necessariamente. Ela apresenta uma oferta específica, enquanto o site apresenta o negócio inteiro. As duas podem funcionar juntas, e a landing page pode virar um site depois." },
       { q: "Preciso fazer anúncio?", a: "Não. Você pode mandar o link no WhatsApp, colocar na bio do Instagram e divulgar onde quiser. Se fizer anúncio, a página recebe esse visitante." },
-      { q: "O que está incluso na entrada e na mensalidade?", a: "Uma página com até 5 seções, com oferta e textos pensados para o seu negócio, otimizada para SEO e GEO, com versão para celular, botão de WhatsApp e uma rodada de ajustes. Depois, a mensalidade de R$ 97 inclui hospedagem, SSL, backup, uma atualização por mês, relatório mensal e SEO local básico, e o domínio .com.br fica incluso nos primeiros 12 meses, registrado no nome da empresa." },
+      { q: "O que está incluso na entrada e na mensalidade?", a: "Uma página com até 5 seções, com oferta e textos pensados para o seu negócio, otimizada para SEO e GEO, com versão para celular, botão de WhatsApp e uma rodada de ajustes. A manutenção, inclusive nos 30 dias grátis da promoção, inclui hospedagem, SSL, backup, uma atualização por mês, relatório mensal e SEO local básico, e o domínio .com.br fica incluso nos primeiros 12 meses, registrado no nome da empresa." },
       { q: "O que é GEO?", a: "É preparar a página para ser entendida e citada por assistentes de IA, como ChatGPT, Gemini e Perplexity: informações objetivas, perguntas respondidas na própria página e dados estruturados. Funciona junto com o SEO do Google." },
       { q: "Formulários e integrações estão inclusos?", a: "O botão abre a conversa no WhatsApp. Automação das respostas, formulários e integrações dependem de análise técnica e orçamento à parte." },
       { q: "O que eu mando para pedir a proposta?", a: "O que você vende, para quem, de onde vêm os visitantes, o que eles devem fazer na página e se você já tem domínio ou hospedagem." },
-      { q: "Como funciona o pagamento?", a: "Na assinatura, R$ 297 (site) + R$ 97 (primeira mensalidade) = R$ 394. Depois, R$ 97 por mês." },
-      { q: "Posso cancelar a mensalidade quando quiser?", a: "Sim. Sem prazo mínimo ou multa, com aviso de 30 dias. Se uma mensalidade vencer durante o aviso, ela será cobrada por inteiro. A página fica no ar até o fim do último mês pago. O domínio continua seu. Os arquivos do site são da Tetelestai desde o início. Você pode comprá-los em até 60 dias após o encerramento por seis mensalidades vigentes, hoje R$ 582." },
+      { q: "Como funciona o pagamento?", a: "Você paga R$ 297 na contratação se o seu contrato estiver entre os 5 primeiros contratos da campanha, somando oficinas e marcenarias do DF. A manutenção é grátis por 30 dias corridos a partir da publicação do site aprovado. A publicação conta como dia 1. Os primeiros R$ 97 vencem no 31º dia. Depois, R$ 97 por mês. O pedido de cotação não reserva a promoção. No plano regular, R$ 297 (site) + R$ 97 (primeira mensalidade) = R$ 394 na assinatura. Depois, R$ 97 por mês." },
+      { q: "Posso cancelar a mensalidade quando quiser?", a: "Sim. Sem prazo mínimo ou multa, com aviso de 30 dias. Se uma mensalidade vencer durante o aviso, ela será cobrada por inteiro, mesmo que o pedido tenha sido feito nos dias grátis. Valem as exceções do contrato. A página fica no ar até o fim do último mês pago. O domínio continua seu. Os arquivos do site são da Tetelestai desde o início. Você pode comprá-los em até 60 dias após o encerramento por seis mensalidades vigentes, hoje R$ 582." },
     ],
     final: { title: "Quer a sua landing page?", text: "Mande uma mensagem contando o que você vende. A proposta vem com preço e prazo." },
   },

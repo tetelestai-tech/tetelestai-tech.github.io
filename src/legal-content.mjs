@@ -27,9 +27,10 @@ export const LEGAL_CONTENT = {
       intro: "Esta política explica o tratamento de dados pessoais no site e nos canais de atendimento da TETELESTAI SOLUCOES EM TECNOLOGIA LTDA, CNPJ 58.138.258/0001-39, identificada também como Tetelestai Tech Solutions e TETELESTAI Atendimento.",
       sections: [
         {
-          title: "Site e contato pelo WhatsApp",
+          title: "Site, formulário da Meta e contato pelo WhatsApp",
           paragraphs: [
             "O site é informativo e não possui formulário. O uso de analytics nas páginas indicadas abaixo depende do seu consentimento.",
+            "O formulário de cotação dos anúncios de sites fica no Facebook ou no Instagram. Se você o enviar, a Meta compartilha com a Tetelestai seu nome, e-mail, nome da empresa, ramo e localização (cidade ou região administrativa e UF). Usamos esses dados para preparar a proposta solicitada e responder por e-mail. O pedido não inscreve você em uma lista de promoções. Se quiser falar pelo WhatsApp, você inicia a conversa.",
             "Ao iniciar uma conversa pelo WhatsApp, o contato ocorre fora deste site e depende das informações que você decidir fornecer. Podemos receber seu nome de perfil, número de telefone, mensagens e os arquivos que você enviar. Se você entrar em contato por email, também recebemos seu endereço de email e o conteúdo enviado.",
             "Não envie senhas, dados bancários, documentos de identidade ou outras informações sensíveis antes de receber orientação sobre o canal adequado.",
           ],
@@ -199,9 +200,10 @@ export const LEGAL_CONTENT = {
       intro: "This policy explains how personal data is handled on the website and through the customer service channels of TETELESTAI SOLUCOES EM TECNOLOGIA LTDA, CNPJ 58.138.258/0001-39, also identified as Tetelestai Tech Solutions and TETELESTAI Atendimento.",
       sections: [
         {
-          title: "Website and WhatsApp contact",
+          title: "Website, Meta form and WhatsApp contact",
           paragraphs: [
             "The website is informational and has no form. Analytics on the pages listed below depends on your consent.",
+            "Our website quote form runs on Facebook or Instagram. When you submit it, Meta shares your name, email, business name, line of business and location (city or administrative region and state) with Tetelestai. We use these details to prepare the quote you requested and reply by email. This does not sign you up for marketing. You can start a WhatsApp conversation if you wish.",
             "When you start a conversation through WhatsApp, contact takes place outside this website and depends on the information you choose to provide. We may receive your profile name, phone number, messages and any files you send. If you contact us by email, we also receive your email address and the content you send.",
             "Do not send passwords, banking details, identity documents or other sensitive information before receiving guidance about the appropriate channel.",
           ],
@@ -414,6 +416,7 @@ for (const lang of ["pt", "en"]) {
 // 2026-11-20: the pages for law firms and for notary offices (PT/EN) joined the measured pages, 18 to 22 (same events and
 // consent policy, no reconfirmation). Only the privacy notice changes and is dated; terms and deletion keep 2026-11-19.
 // Same date: campaign origin (three utm tags) joined the measured data under consent policy v5, with reconfirmation.
-LEGAL_CONTENT.pt.privacy.updated = "Atualizado em 20 de novembro de 2026";
-LEGAL_CONTENT.en.privacy.updated = "Updated on November 20, 2026";
-for (const lang of ["pt", "en"]) LEGAL_CONTENT[lang].privacy.updatedDate = "2026-11-20";
+// 2026-12-26: external quote form for the landing page campaign. No change to on-site analytics.
+LEGAL_CONTENT.pt.privacy.updated = "Atualizado em 26 de dezembro de 2026";
+LEGAL_CONTENT.en.privacy.updated = "Updated on December 26, 2026";
+for (const lang of ["pt", "en"]) LEGAL_CONTENT[lang].privacy.updatedDate = "2026-12-26";

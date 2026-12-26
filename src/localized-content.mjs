@@ -21,7 +21,7 @@ export const EN_SERVICE_PAGES = {
       eyebrow: 'Website or landing page?', title: 'Choose by what your customers need to see',
       options: [
         { badge: 'Multiple pages', title: 'Full website', items: ['One page per service', 'Gallery, about, FAQ and contact', 'Better odds of ranking for each service', 'Can grow with a blog or other languages'], price: 'Quoted per project', cta: 'Get a website quote' },
-        { badge: 'One page', title: 'Landing page', items: ['One offer, one action', 'First version within 2 business days of payment and receipt of all materials', 'Great to share on WhatsApp and Instagram', 'Can grow into a full website later'], price: 'R$ 394 at signing. Then R$ 97/month.', cta: 'See the landing page' },
+        { badge: 'One page', title: 'Landing page', items: ['One offer, one action', 'First version within 2 business days of payment and receipt of all materials', 'Great to share on WhatsApp and Instagram', 'Can grow into a full website later'], price: 'R$ 297 at signing', priceNote: 'First 5 contracts with auto repair and woodworking shops in the Federal District. Get 30 days of free maintenance from launch, then pay R$ 97 per month starting on day 31. Regular price is R$ 394 at signing, then R$ 97 per month.', cta: 'See the landing page' },
       ],
     },
     features: {
@@ -42,7 +42,7 @@ export const EN_SERVICE_PAGES = {
     how: { eyebrow: 'How it works', title: 'From first message to a live website' },
     faqTitle: { eyebrow: 'FAQ', title: 'Questions about website development' },
     faqs: [
-      { q: 'How much does a full website cost?', a: "It depends on the number of pages and features. You get the price in writing after a WhatsApp conversation, along with the timeline and what's included. The offer of R$ 394 at signing and R$ 97 per month after the first month applies only to the landing page." },
+      { q: 'How much does a full website cost?', a: "It depends on the number of pages and features. You get the price in writing after a WhatsApp conversation, along with the timeline and what's included. The Federal District promotion is for landing pages only. The regular landing page price at signing is R$ 394 (R$ 297 for the page plus R$ 97 for the first month), then R$ 97 per month." },
       { q: 'How long does it take?', a: 'The proposal sets the timeline for a full website. For a landing page, you receive the first version within 2 business days of payment confirmation and receipt of all materials. We only publish with your approval.' },
       { q: 'Will my website show up on Google and in AI assistants?', a: 'Every site ships optimized for SEO and GEO: titles, descriptions, structured data, a sitemap and clear copy that Google and assistants such as ChatGPT, Gemini and Perplexity can understand and cite. Rankings also depend on competition and content over time.' },
       { q: 'Do I need texts and photos ready?', a: "It helps to gather what you have. The proposal states what will be used, what's missing and who handles each part." },
@@ -54,16 +54,16 @@ export const EN_SERVICE_PAGES = {
   landingPages: {
     path: '/en/landing-pages/',
     label: 'Landing page development',
-    metaTitle: 'Landing pages: R$ 394 at signing | Tetelestai',
-    metaDescription: 'A custom landing page with a WhatsApp button. R$ 394 at signing, including the first month. Then R$ 97 per month.',
-    eyebrow: 'Landing page · One page',
-    heading: 'A custom landing page for R$ 394 at signing',
-    intro: 'R$ 297 for the page and R$ 97 for the first month. Then R$ 97 per month. Get the first version within 2 business days of payment confirmation and receipt of all materials. We only publish with your approval.',
+    metaTitle: 'Landing pages for auto repair and woodworking shops in the DF',
+    metaDescription: 'First 5 contracts with auto repair and woodworking shops in the Federal District. R$ 297 at signing, 30 days free from launch, then R$ 97/month starting on day 31.',
+    eyebrow: 'Federal District · Auto repair and woodworking shops · First 5 contracts',
+    heading: 'A landing page for R$ 297 at signing',
+    intro: 'Get 30 days of free maintenance. The day your site goes live is day 1. The first R$ 97 payment is due on day 31, then R$ 97 per month. Regular price is R$ 394 at signing, then R$ 97 per month.',
     ctaLabel: 'I want my landing page',
     secondaryLabel: 'See a live example',
-    waMessage: "Hi! I'd like the landing page for R$ 394 at signing and R$ 97 per month from the second month.",
+    waMessage: "Hi! I’d like a landing page quote. Is the offer for auto repair and woodworking shops in the Federal District still available?",
     price: '297.00',
-    facts: [['Price', 'R$ 394 at signing. Then R$ 97/month.'], ['Includes', '1 page, up to 5 sections'], ['Offer and copy', 'Tailored to your business'], ['SEO and GEO', 'Included'], ['Mobile + WhatsApp', 'Included'], ['Timeline', 'First version within 2 business days of payment and receipt of all materials'], ['Monthly fee', 'Hosting, SSL, backups and 1 update/month'], ['.com.br domain', '12 months included, in your name']],
+    facts: [['Federal District offer', '5 contracts in total across both trades'], ['Includes', '1 page, up to 5 sections'], ['Offer and copy', 'Tailored to your business'], ['SEO and GEO', 'Included'], ['Mobile + WhatsApp', 'Included'], ['Timeline', 'First version within 2 business days of payment and receipt of all materials'], ['Monthly fee', 'Hosting, SSL, backups and 1 update/month'], ['.com.br domain', '12 months included, in your name']],
     audience: {
       eyebrow: "Who it's for", title: 'For businesses that sell through conversation',
       items: [
@@ -92,12 +92,12 @@ export const EN_SERVICE_PAGES = {
     faqs: [
       { q: 'Does a landing page replace a website?', a: 'Not necessarily. It presents one specific offer, while a website presents the whole business. Both can work together, and a landing page can grow into a website later.' },
       { q: 'Do I need to run ads?', a: 'No. Share the link on WhatsApp, add it to your Instagram bio and post it anywhere. If you run ads, the page is ready for those visitors.' },
-      { q: "What do the upfront payment and the monthly fee include?", a: 'One page with up to 5 sections, with an offer and copy written for your business, optimized for SEO and GEO, with a mobile version, a WhatsApp button and one round of revisions. After that, the R$ 97 monthly fee covers hosting, SSL, backups, one update a month, a monthly report and basic local SEO, and the .com.br domain is included for the first 12 months, registered in the client\'s name.' },
+      { q: "What do the upfront payment and the monthly fee include?", a: 'One page with up to 5 sections, with an offer and copy written for your business, optimized for SEO and GEO, with a mobile version, a WhatsApp button and one round of revisions. Maintenance, including the 30 free days under the offer, covers hosting, SSL, backups, one update a month, a monthly report and basic local SEO, and the .com.br domain is included for the first 12 months, registered in the client\'s name.' },
       { q: 'What is GEO?', a: 'Generative engine optimization: preparing the page so AI assistants such as ChatGPT, Gemini and Perplexity can understand and cite it, with clear facts, questions answered on the page and structured data. It works alongside SEO for Google.' },
       { q: 'Are forms and integrations included?', a: 'The button opens a WhatsApp conversation. Reply automation, forms and integrations require a technical assessment and a separate quote.' },
       { q: 'What should I send to get a proposal?', a: 'What you sell, to whom, where visitors come from, what they should do on the page and whether you already have a domain or hosting.' },
-      { q: 'How does payment work?', a: 'At signing, R$ 297 for the page + R$ 97 for the first month = R$ 394. Then R$ 97 per month.' },
-      { q: 'Can I cancel the monthly fee whenever I want?', a: "Yes. There is no minimum term or cancellation fee. Give 30 days’ notice. Any monthly fee due during the notice period is payable in full. The page stays online until the end of the last paid month and the domain stays yours. Tetelestai owns the files from the outset. Within 60 days of the end of the contract, you can buy them for six monthly fees at the current rate, now R$ 582." },
+      { q: 'How does payment work?', a: 'The first 5 contracts across auto repair and woodworking shops in the Federal District cost R$ 297 at signing. Maintenance is free for 30 calendar days starting on the day the approved site goes live. Launch day is day 1. The first R$ 97 is due on day 31, then R$ 97 per month. A quote request does not reserve the offer. The regular price at signing is R$ 394 (R$ 297 for the page plus R$ 97 for the first month), then R$ 97 per month.' },
+      { q: 'Can I cancel the monthly fee whenever I want?', a: "Yes. There is no minimum term or cancellation fee. Give 30 days’ notice. Any monthly fee due during the notice period is payable in full, even if you gave notice during the free period. Contract exceptions apply. The page stays online until the end of the last paid month and the domain stays yours. Tetelestai owns the files from the outset. Within 60 days of the end of the contract, you can buy them for six monthly fees at the current rate, now R$ 582." },
     ],
     final: { title: 'Want your landing page?', text: 'Send a message telling us what you sell. The proposal comes with price and timeline.' },
   },

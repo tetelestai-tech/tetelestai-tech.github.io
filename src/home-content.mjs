@@ -31,10 +31,10 @@ export const UI = {
     // Under the final button (20/11): the e-mail as a second way in, and who answers first on WhatsApp (diagnosis pages).
     emailAlt: "Prefere e-mail?",
     agentNote: "Quem responde primeiro é a nossa assistente virtual de IA, o mesmo tipo de atendimento que oferecemos. Você pode pedir atendimento humano a qualquer momento.",
-    // Landing page offer (R$ 297 + R$ 97/month since 09/11), kept on the landing page's own page.
-    ctaLanding: "R$ 394 na assinatura",
-    ctaLandingLong: "Landing page · R$ 394 na assinatura",
-    waLanding: "Olá! Quero a landing page de R$ 394 na assinatura e R$ 97 por mês a partir do segundo mês.",
+    // Preço e disponibilidade da campanha são confirmados na proposta.
+    ctaLanding: "Pedir proposta",
+    ctaLandingLong: "Pedir proposta de landing page",
+    waLanding: "Olá! Quero uma proposta de landing page. A promoção para oficinas e marcenarias do DF ainda está disponível?",
     floatLabel: "Conversar no WhatsApp",
     menuOpen: "Abrir menu",
     menuClose: "Fechar menu",
@@ -97,9 +97,9 @@ export const UI = {
     waDiagnosis: "Hello! I'd like the AI and automation diagnosis.",
     emailAlt: "Prefer email?",
     agentNote: "The first reply comes from our AI virtual assistant, the same kind of service we offer. You can ask for a person at any time.",
-    ctaLanding: "R$ 394 at signing",
-    ctaLandingLong: "Landing page · R$ 394 at signing",
-    waLanding: "Hi! I'd like the landing page for R$ 394 at signing and R$ 97 per month from the second month.",
+    ctaLanding: "Get a quote",
+    ctaLandingLong: "Get a landing page quote",
+    waLanding: "Hi! I’d like a landing page quote. Is the offer for auto repair and woodworking shops in the Federal District still available?",
     floatLabel: "Chat on WhatsApp",
     menuOpen: "Open menu",
     menuClose: "Close menu",
@@ -415,24 +415,26 @@ export const SITE_STEPS = {
 export const HOW_STEPS = {
   pt: [
     { k: "Passo 1", title: "Você conta o que vende", text: "Pelo WhatsApp: o que você oferece, para quem e o que o cliente precisa fazer depois de ler a página." },
-    { k: "Passo 2", title: "Você recebe a proposta", text: "Preço, prazo e o que está incluso, por escrito. Na assinatura, R$ 297 (site) + R$ 97 (primeira mensalidade) = R$ 394. Depois, R$ 97 por mês." },
+    { k: "Passo 2", title: "Você recebe a proposta", text: "A gente confirma por escrito se a oferta ainda está disponível, o valor, o prazo e o que está incluso. Pedir uma proposta não reserva a promoção." },
     { k: "Passo 3", title: "A página vai ao ar", text: "Você recebe a primeira versão em até 2 dias úteis após a confirmação do pagamento e o recebimento de todo o material. Você pode pedir uma rodada de ajustes. Só publicamos com a sua aprovação." },
   ],
   en: [
     { k: "Step 1", title: "Tell us what you sell", text: "On WhatsApp: what you offer, who it's for and what customers should do after reading the page." },
-    { k: "Step 2", title: "Get a written proposal", text: "Price, timeline and what's included, in writing. At signing, R$ 297 for the page + R$ 97 for the first month = R$ 394. Then R$ 97 per month." },
+    { k: "Step 2", title: "Get a written proposal", text: "We confirm availability, price, timing and what’s included in writing. Requesting a quote does not reserve the offer." },
     { k: "Step 3", title: "Your page goes live", text: "You receive the first version within 2 business days of payment confirmation and receipt of all materials. You can request one round of changes. We only publish with your approval." },
   ],
 };
 
 export const LANDING_RECEIPT = {
   pt: {
-    title: "Landing page", place: "Online · todo o Brasil", total: "R$ 394", split: "Na assinatura, R$ 297 pela página e R$ 97 pelo primeiro mês. Depois, R$ 97 por mês.",
+    bonus: { label: "Primeira mensalidade", amount: "R$ 97", free: "GRÁTIS" },
+    title: "Oficinas e marcenarias do DF", place: "5 primeiros contratos", total: "R$ 297", split: "Na contratação. Manutenção grátis por 30 dias a partir da publicação. R$ 97 por mês a partir do 31º dia. Fora da promoção, R$ 394 na contratação e depois R$ 97 por mês.",
     note: "O prazo começa após a confirmação do pagamento e o recebimento de todo o material. Só publicamos com a sua aprovação.", cta: "Quero minha landing page",
     rows: [["Página", "1, até 5 seções"], ["Oferta e textos", "sob medida"], ["SEO e GEO", "incluso"], ["Celular e WhatsApp", "incluso"], ["Ajustes", "1 rodada"], ["Primeira versão", "até 2 dias úteis"], ["Mensalidade", "hospedagem, SSL, backup, 1 atualização"], ["Domínio .com.br", "1º ano incluso"], ["Cancelamento", "30 dias de aviso, sem multa"]],
   },
   en: {
-    title: "Landing page", place: "Online · Brazil and abroad", total: "R$ 394", split: "At signing, R$ 297 for the page and R$ 97 for the first month. Then R$ 97 per month.",
+    bonus: { label: "First month", amount: "R$ 97", free: "FREE" },
+    title: "Auto repair and woodworking shops in the Federal District", place: "First 5 contracts", total: "R$ 297", split: "At signing. Get 30 days of free maintenance from launch, then pay R$ 97 per month starting on day 31. Regular price is R$ 394 at signing, then R$ 97 per month.",
     note: "The timeline starts once payment is confirmed and we have all your materials. We only publish with your approval.", cta: "I want my landing page",
     rows: [["Page", "1, up to 5 sections"], ["Offer and copy", "tailored"], ["SEO and GEO", "included"], ["Mobile + WhatsApp", "included"], ["Revisions", "1 round"], ["First version", "within 2 business days"], ["Monthly fee", "hosting, SSL, backups, 1 update"], [".com.br domain", "1st year included"], ["Cancellation", "30 days' notice, no fee"]],
   },

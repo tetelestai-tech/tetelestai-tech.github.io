@@ -192,6 +192,7 @@ export function Receipt({ data, message }) {
         <div className="receipt__rows">
           {data.rows.map(([label, value]) => <div className="receipt__row" key={label}><span>{label}</span><i /><span>{value}</span></div>)}
         </div>
+        {data.bonus && <div className="receipt__bonus"><span>{data.bonus.label}</span><span><del>{data.bonus.amount}</del>{" "}<b>{data.bonus.free}</b></span></div>}
         <div className="receipt__cut receipt__cut--total" />
         <div className="receipt__total"><span>Total</span><strong>{data.total}</strong></div>
         <p className="receipt__split">{data.split}</p>

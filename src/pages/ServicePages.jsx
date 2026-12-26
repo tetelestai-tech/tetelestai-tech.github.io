@@ -50,6 +50,7 @@ export function SitesPage({ locale }) {
               <span className="badge">{landing.badge}</span><h3 className="h3">{landing.title}</h3>
               <ul>{landing.items.map(item => <li key={item}>{item}</li>)}</ul>
               <p className="price">{landing.price}</p>
+              <p>{landing.priceNote}</p>
               <div><a className="btn btn--ghost" href={pathFor("landingPages", locale)}>{landing.cta}</a></div>
             </div>
           </div>

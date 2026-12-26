@@ -425,7 +425,9 @@ test("publishes the confirmed service and contact content", async () => {
   assert.doesNotMatch(productionJavaScript, /People at the center\./);
 
   // The landing page offer and its written terms.
-  // The first monthly payment is due at signing, for a total of R$ 394.
+  // Keep the regular offer separate from the five discounted DF contracts.
+  assert.match(productionJavaScript, /5 primeiros contratos da campanha/);
+  assert.match(productionJavaScript, /primeira mensalidade de R\$\s97 vence no 31º dia/);
   assert.match(productionJavaScript, /R\$\s394 na assinatura/);
   assert.match(productionJavaScript, /R\$\s297 \(site\) \+ R\$\s97 \(primeira mensalidade\) = R\$\s394/);
   assert.match(productionJavaScript, /primeira versão em até 2 dias úteis após a confirmação do pagamento e o recebimento de todo o material/);

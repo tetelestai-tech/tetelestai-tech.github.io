@@ -38,7 +38,7 @@ const servicePages = [
   },
   {
     path: "/criacao-de-landing-pages/",
-    heading: "Landing page sob medida por R$\u00a0394 na assinatura",
+    heading: "Landing page por R$\u00a0297 na contratação",
     titlePattern: /criação de landing page/i,
     canonical: "https://tetelestai.tech/criacao-de-landing-pages/",
     shell: "/criacao-de-landing-pages/index.html",
